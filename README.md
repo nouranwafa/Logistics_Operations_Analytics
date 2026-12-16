@@ -4,7 +4,6 @@
 
 I built this end to end on a public Kaggle dataset of trucking operations (2022 to 2024): data profiling and shaping in SQL Server, a validated analytics layer, a Power BI star schema with 42 DAX measures, and a six-page report that ends in business recommendations. It is a portfolio project, not a client engagement.
 
-![Overview page](powerbi/screenshots/01_overview.png)
 
 ## Highlights
 
